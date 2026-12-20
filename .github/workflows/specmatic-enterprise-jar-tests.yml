@@ -263,6 +263,10 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: specmatic-outputs
+          retention-days: 3
           path: |
             outputs/**
             consolidated_output/**
+            !outputs/*/*/*/artifacts/*.zip
+            !outputs/**/*.jar
+            !consolidated_output/**/*.jar
